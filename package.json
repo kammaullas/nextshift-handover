@@ -1,0 +1,8 @@
+{
+  "name": "nextshift-handover",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A shift handover board that Claude can fill through MCP; no AI calls in the app.",
+  "scripts": { "start": "node server.mjs" },
+  "engines": { "node": ">=20" }
+}
