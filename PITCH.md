@@ -1,38 +1,38 @@
 # NextShift founder video
 
-Target runtime: about 4:35. Keep the spoken pace natural. Bracketed text must be replaced with your real details; no personal background or customer results have been invented.
+Target runtime: about 3:00. Speak naturally and leave a short pause while the MCP action runs. The script uses details from your resume and keeps targets clearly separate from proven results.
 
-## 0:00–0:40 | Who I am
+## 0:00–0:25 | Who I am
 
-“Hi, I’m Kamma Ullas, founder of NextShift. I’m a full-stack developer, and I’ve built projects across JavaScript and Python, including an expense tracker and a vehicle booking system. I started NextShift around a problem I keep noticing in shift-based work: the next person often starts with half the story. A guest request is in a chat, a supplier issue is in someone’s memory, and the person who knows has already gone home.”
+“Hi, I’m Kamma Ullas, founder of NextShift and a computer science student at SRM University AP. I build full-stack products, and recently interned as a MERN Stack Developer at Edubot Technologies, where I built role-based workflows and dashboards. I’m interested in tools that make everyday operations clearer for the people doing the work.”
 
-## 0:40–1:10 | Best work
+## 0:25–0:45 | Best work
 
-“The thing I’m proudest of is making a handover easy to act on. A short request becomes a card with an area, owner, urgency, due time, and status, and a person can edit it in the app. In this demo, I’ll show the request becoming a saved card and then change its status. I kept the first version focused on proving that one workflow end to end.”
+“One project from my resume is TrashCash, a waste collection management system with QR pickup verification, GPS tracking, and role-based dashboards. That work taught me to connect a real-world task to a clear, trackable workflow. NextShift applies the same idea to shift handovers.”
 
-Do not claim users, revenue, or a public deployment until those are true. The first version has been shown working locally; record the demo against the public service after deployment.
+## 0:45–1:15 | Why this can win
 
-## 1:10–2:05 | Why this wins
+“NextShift is for independent hotels, hostels, and cafes where a small team hands work across shifts. A request can get lost in chat or stay in one person’s memory. NextShift turns it into an assigned card with urgency, timing, and status, so the next shift knows what needs action. Claude can understand and write the handover, while NextShift keeps the shared operational record the team can update.”
 
-“NextShift is for independent hotels, hostels, and cafes with small teams and frequent handovers. The problem isn’t that nobody can write a note. It’s that a note is easy to lose, hard to assign, and disconnected from what happens next. Claude by itself can draft a good handover, but it doesn’t keep a shared board open for the whole team, preserve the status after the chat, or give the next shift one place to pick up the work. NextShift does that operational part. Claude stays the thinking and writing layer, paid for through the customer’s own Claude plan.”
+## 1:15–2:25 | Demo
 
-## 2:05–3:55 | Demo
-
-Show the real Claude connector and the app side by side. Use the prompt below. Wait for the MCP tool call to finish, then refresh the board if necessary. Open the new card and change its status or owner. Make sure no real guest information appears in the recording.
+**Show Claude and the NextShift board side by side. Enter this prompt, then let it run:**
 
 > Add a handover for the morning team: the oat milk delivery is short by two cartons. Put it under Kitchen, assign it to the morning lead, mark it high urgency, and ask them to call the supplier by 10 am.
 
-“Claude understood the request and wrote the handover through NextShift’s MCP tools. Here it is on the board. Now I can edit the owner, timing, or status, and the team can see that same update later. There’s no AI key or model call in this app: it validates and saves the handover, then serves the board.”
+**Say while the tool runs:** “I’m asking Claude to turn a plain-language request into a handover using NextShift’s MCP connection.”
 
-For the submission, use the deployed board URL and confirm the reviewer can open it before recording.
+**Show the new card on the board, then edit its status:**
 
-## 3:55–4:40 | Money and growth
+“The handover is now on the shared board with its details. I can update the status here, and the team has one place to see what’s still open. The app itself doesn’t call an AI model; Claude handles the language, and NextShift validates and stores the handover.”
 
-“I’d start at $29 per location per month, with a small free trial. This demo currently runs on Render’s Free tier, so its hosting cost is zero within the plan’s included usage. That’s a demo cost, not a production cost: before serving paying venues, I’d budget for storage that keeps customer data through restarts, then validate the full cost with pilots. I’d find the first 100 through direct outreach to independent operators, local hospitality groups, and referrals from early pilots. At one year, my target is 250 paying locations, or about $7,250 monthly recurring revenue at that price. At three years, the goal is 2,000 locations, or $58,000 monthly recurring revenue, subject to proving retention and acquisition costs. NextShift keeps the handoff useful after Claude finishes the chat. Thank you.”
+## 2:25–3:00 | Money and growth
 
-## Before recording
+“I’d test a price of $29 per location per month, starting with a free trial. This demo is hosted on Render’s Free tier at no hosting charge within its included limits; production needs durable storage, so I’d validate those costs with pilots. I’d find the first 100 locations through direct outreach, local hospitality groups, and referrals. My targets are 250 paying locations in year one and 2,000 by year three, if retention and acquisition costs work. Those are goals, not current results. Thank you.”
 
-- Replace the founder background placeholder with your real experience.
-- Replace any demo claims with what is true on recording day.
-- Deploy and verify a public URL; record Claude creating a handover and a human editing it.
-- Keep the final cut under five minutes, including any title card.
+## Recording notes
+
+- Aim for a calm pace; the demo action and screen changes are part of the three minutes.
+- Keep guest names and other real customer information out of view.
+- Confirm the public board opens before recording, and keep the final cut under three minutes.
+- The year-one and year-three figures are projections, not existing customers or revenue.
